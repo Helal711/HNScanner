@@ -1,0 +1,1 @@
+This APK contains 36912 classes. Smali disassembly is skipped above 30000 classes to keep decompilation fast. The Java sources that were emitted remain available.
